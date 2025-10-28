@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="TestServlet:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/TestServlet_jar</output-path>
+    <root id="archive" name="TestServlet.jar">
+      <element id="module-output" name="TestServlet" />
+      <element id="extracted-dir" path="X:/apache-tomcat-9.0.111/lib/servlet-api.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
